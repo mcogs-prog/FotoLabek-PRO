@@ -1,0 +1,19 @@
+FOTO LABEK PRO v4.0.0 — Profesjonalna ciemnia fotograficzna dla Windows 11 (OGŚ Studio)
+
+Poznaj Foto labek PRO v4.0.0 — lekką, błyskawiczną i całkowicie niezależną aplikację desktopową do wywoływania i obróbki zdjęć, stworzoną pod szyldem OGŚ.
+
+CO NOWEGO W WERSJI 4.0.0?
+• Tarcza Bezpieczeństwa OGŚ — automatyczna weryfikacja nagłówków binarnych (magic bytes) wczytywanych plików oraz opcja usuwania wrażliwych danych EXIF/GPS przy eksporcie.
+• Obsługa profesjonalnych 3D LUT (.cube) — wczytuj filmowe profile barwne z DaVinci Resolve, Photoshopa i Lightrooma z płynną regulacją krycia.
+• Punktowy Retusz Plamek (Spot Heal) — usuwaj paprochy matrycy i drobne skazy jednym kliknięciem na zdjęciu.
+• Prawdziwy filtr Dehaze — skuteczne usuwanie zamglenia atmosferycznego z zachowaniem naturalnej głębi kolorów.
+• Trwała pamięć konfiguracji — program zapamiętuje Twój język (PL/EN/DE/LT), motyw, znak wodny i ostatni folder roboczy.
+
+KLUCZOWE MOŻLIWOŚCI:
+• 30 wbudowanych presetów (w tym autorska kolekcja Podlasie & Natura) + inteligentne automaty AI + własne presety użytkownika.
+• Wielowątkowy silnik ostrości (Unsharp Mask), lokalnego mikrokontrastu (Clarity) i redukcji szumów.
+• Filtry lokalne (Gradient połówkowy ND i Filtr radialny), interaktywne krzywe RGB, pipeta balansu bieli i ostrzeganie o przepałach.
+• Niedestrukcyjna edycja zapisywana w plikach .labek dla każdego zdjęcia osobno + eksport wsadowy (Batch) z osadzaniem profili sRGB ICC.
+• Bezpośrednie skanowanie obrazów (WIA), ramki passe-partout, tekstowy i graficzny znak wodny (Logo PNG).
+
+Stworzone w OGŚ (mcogś & Gemini) • 2026

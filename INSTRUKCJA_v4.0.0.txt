@@ -1,0 +1,28 @@
+========================================================================
+FOTO LABEK PRO v4.0.0 — INSTRUKCJA OBSŁUGI (OGŚ Studio)
+========================================================================
+
+1. WYMAGANIA I INSTALACJA
+- System: Windows 11 / Windows 10 (64-bit, win-x64).
+- Kompilacja ze źródeł: uruchom w PowerShell skrypt build.ps1 (wymaga .NET 8 SDK oraz Inno Setup 7).
+- Gotowy instalator tworzy się w folderze Output\FotoLabek_PRO_v4.0.0_Setup.exe.
+
+2. NOWOŚCI W WERSJI 4.0.0
+- Tarcza Bezpieczeństwa OGŚ (SecurityShield): weryfikacja sygnatur binarnych (magic bytes) przy wczytywaniu obrazów, blokada podszytych plików wykonywalnych oraz czyszczenie wrażliwych metadanych EXIF/GPS przy eksporcie.
+- Obsługa 3D LUT (.cube): w zakładce "Presety" -> "3D LUT (.CUBE)" wczytasz profesjonalne tablice barwne z Photoshop / DaVinci Resolve / Lightroom z regulacją siły krycia (0-100%).
+- Punktowy Retusz Plamek (Spot Heal): kliknij "Retusz" na pasku narzędzi, ustaw rozmiar pędzla w zakładce "Maski" i klikaj bezpośrednio w paprochy matrycy lub skazy na zdjęciu.
+- Prawdziwy algorytm Dehaze: dedykowany suwak w zakładce "Światło" usuwający zamglenie atmosferyczne i przywracający kontrast w mglistych kadrach.
+- Trwałe zapamiętywanie ustawień (settings_v4.json): aplikacja pamięta język, motyw (Ciemny/Jasny), ostatni folder, znak wodny i ustawienia eksportu między uruchomieniami.
+
+3. SKRÓTY KLAWISZOWE
+- Spacja (przytrzymanie): podgląd surowego oryginału
+- J: ostrzeganie o przepałach bieli (czerwony) i smolistych czerniach (niebieski)
+- P: oznaczenie zdjęcia gwiazdką (do eksportu serii)
+- F11: podgląd pełnoekranowy
+- Ctrl + Z / Ctrl + Y: Cofnij / Ponów (do 40 kroków)
+- Ctrl + C / Ctrl + V: Kopiuj / Wklej cały przepis edycji między zdjęciami
+- Ctrl + S: Szybki zapis zdjęcia
+- Strzałki Lewo / Prawo: przełączanie zdjęć na taśmie miniatur
+- Rolka myszki: powiększenie (Zoom), przeciąganie LPM: przesuwanie (Pan)
+
+Autor: OGŚ (mcogś & Gemini) 2026
